@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World Cup 2026 Prediction Portal</title>
+  <!-- Google Fonts: Inter and Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <!-- FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dark-mode">
+  <div class="glow-bg">
+    <div class="glow-1"></div>
+    <div class="glow-2"></div>
+  </div>
+
+  <header class="app-header">
+    <div class="header-container">
+      <div class="logo-area">
+        <i class="fa-solid fa-trophy trophy-icon animate-pulse"></i>
+        <div>
+          <h1>WORLD CUP 2026</h1>
+          <p class="subtitle">Group Stage Predictor & Leaderboard</p>
+        </div>
+      </div>
+      <div class="countdown-badge" id="countdown-timer">
+        <span class="label">Kickoff In</span>
+        <span class="time" id="countdown-clock">--d --h --m</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="app-nav">
+    <div class="nav-container">
+      <button class="nav-btn active" data-tab="predictor" id="nav-predictor">
+        <i class="fa-solid fa-pen-to-square"></i> Submit Predictions
+      </button>
+      <button class="nav-btn" data-tab="leaderboard" id="nav-leaderboard">
+        <i class="fa-solid fa-ranking-star"></i> Leaderboard
+      </button>
+      <button class="nav-btn" data-tab="admin" id="nav-admin">
+        <i class="fa-solid fa-user-shield"></i> Admin Panel
+      </button>
+    </div>
+  </nav>
+
+  <main class="app-main">
+    <div class="content-container" id="app-view-container">
+      <!-- Active view will render here -->
+      <div class="loading-spinner">
+        <i class="fa-solid fa-circle-notch fa-spin"></i> Loading Predictor...
+      </div>
+    </div>
+  </main>
+
+  <footer class="app-footer">
+    <div class="footer-container">
+      <p>&copy; 2026 FIFA World Cup Prediction Community</p>
+      <div class="footer-meta">
+        <span><i class="fa-solid fa-clock"></i> June 8, 2026</span>
+        <span class="divider">|</span>
+        <span><i class="fa-brands fa-whatsapp"></i> WhatsApp Enabled</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main ES6 Entry Point -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
